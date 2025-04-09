@@ -1,0 +1,14 @@
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\bin\Debug\net8.0\FirstConsoleApplication.exe
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\bin\Debug\net8.0\FirstConsoleApplication.deps.json
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\bin\Debug\net8.0\FirstConsoleApplication.runtimeconfig.json
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\bin\Debug\net8.0\FirstConsoleApplication.dll
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\bin\Debug\net8.0\FirstConsoleApplication.pdb
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\FirstConsoleApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\FirstConsoleApplication.AssemblyInfoInputs.cache
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\FirstConsoleApplication.AssemblyInfo.cs
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\FirstConsoleApplication.csproj.CoreCompileInputs.cache
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\FirstConsoleApplication.dll
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\refint\FirstConsoleApplication.dll
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\FirstConsoleApplication.pdb
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\FirstConsoleApplication.genruntimeconfig.cache
+C:\Proffesional\c# Practice\FirstConsoleAPp\FirstConsoleApplication\obj\Debug\net8.0\ref\FirstConsoleApplication.dll

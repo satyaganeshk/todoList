@@ -1,0 +1,314 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\cosmosdb\\cosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:cosmosdb\\cosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\cosmosdb\\icosmosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:cosmosdb\\icosmosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\entity\\studententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:entity\\studententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\crudapplication.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:crudapplication.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\interfaces\\istudentinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:interfaces\\istudentinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SatyaGaneshKamireddy\\.nuget\\packages\\microsoft.azure.cosmos\\3.48.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\crudapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:crudapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\service\\teacherservics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:service\\teacherservics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\crudapplication\\service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546C65C-2BD0-4B37-AB9A-FC74AB72ABA0}|CRUDApplication.csproj|solutionrelative:service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:35:24.175Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentEntity.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Entity\\StudentEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\StudentEntity.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Entity\\StudentEntity.cs",
+              "RelativeToolTip": "Entity\\StudentEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T04:51:43.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:26:34.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICosmosService.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CosmosDB\\ICosmosService.cs",
+              "RelativeDocumentMoniker": "CosmosDB\\ICosmosService.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CosmosDB\\ICosmosService.cs",
+              "RelativeToolTip": "CosmosDB\\ICosmosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T07:26:28.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "service.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\service.cs",
+              "RelativeDocumentMoniker": "service.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\service.cs",
+              "RelativeToolTip": "service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:30:59.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-04T07:02:27.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CosmosDBService.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CosmosDB\\CosmosDBService.cs",
+              "RelativeDocumentMoniker": "CosmosDB\\CosmosDBService.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CosmosDB\\CosmosDBService.cs",
+              "RelativeToolTip": "CosmosDB\\CosmosDBService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T07:26:52.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-04T09:45:27.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CRUDApplication.http",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CRUDApplication.http",
+              "RelativeDocumentMoniker": "CRUDApplication.http",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CRUDApplication.http",
+              "RelativeToolTip": "CRUDApplication.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-04-03T10:18:30.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T09:04:08.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-03T10:13:08.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T09:04:18.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IStudentInterface.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Interfaces\\IStudentInterface.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IStudentInterface.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Interfaces\\IStudentInterface.cs",
+              "RelativeToolTip": "Interfaces\\IStudentInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:50:11.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Microsoft.Azure.Cosmos.targets",
+              "DocumentMoniker": "C:\\Users\\SatyaGaneshKamireddy\\.nuget\\packages\\microsoft.azure.cosmos\\3.48.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Users\\SatyaGaneshKamireddy\\.nuget\\packages\\microsoft.azure.cosmos\\3.48.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets",
+              "ToolTip": "C:\\Users\\SatyaGaneshKamireddy\\.nuget\\packages\\microsoft.azure.cosmos\\3.48.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Users\\SatyaGaneshKamireddy\\.nuget\\packages\\microsoft.azure.cosmos\\3.48.0\\buildTransitive\\netstandard2.0\\Microsoft.Azure.Cosmos.targets",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-04-04T07:35:43.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CRUDApplication.csproj",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CRUDApplication.csproj",
+              "RelativeDocumentMoniker": "CRUDApplication.csproj",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\CRUDApplication.csproj",
+              "RelativeToolTip": "CRUDApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-03T11:38:05.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:36:04.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TeacherServics.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Service\\TeacherServics.cs",
+              "RelativeDocumentMoniker": "Service\\TeacherServics.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Service\\TeacherServics.cs",
+              "RelativeToolTip": "Service\\TeacherServics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:39:47.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Service\\StudentService.cs",
+              "RelativeDocumentMoniker": "Service\\StudentService.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\CRUDApplication\\Service\\StudentService.cs",
+              "RelativeToolTip": "Service\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:39:26.871Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

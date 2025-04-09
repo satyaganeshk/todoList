@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\cosmosdb\\cosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:cosmosdb\\cosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\dto\\tododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:dto\\tododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\entity\\todoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:entity\\todoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\models\\cosmosdbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:models\\cosmosdbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\todo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:todo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\cosmosdb\\icosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:cosmosdb\\icosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\controllers\\codefile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:controllers\\codefile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\todo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:todo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|c:\\proffesional\\c# practice\\firstconsoleapp\\todo\\todo.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A302D67B-3C78-429D-8BA3-C1BAA00AA8D4}|todo.csproj|solutionrelative:todo.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoController.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "Controllers\\TodoController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T05:46:32.013Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T06:13:26.743Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "todo.csproj",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\todo.csproj",
+              "RelativeDocumentMoniker": "todo.csproj",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\todo.csproj",
+              "RelativeToolTip": "todo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-09T11:22:38.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CosmosDbService.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\CosmosDb\\CosmosDbService.cs",
+              "RelativeDocumentMoniker": "CosmosDb\\CosmosDbService.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\CosmosDb\\CosmosDbService.cs",
+              "RelativeToolTip": "CosmosDb\\CosmosDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:41:23.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CosmosDbConfig.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Models\\CosmosDbConfig.cs",
+              "RelativeDocumentMoniker": "Models\\CosmosDbConfig.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Models\\CosmosDbConfig.cs",
+              "RelativeToolTip": "Models\\CosmosDbConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:41:16.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-09T06:13:34.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoEntity.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Entity\\TodoEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\TodoEntity.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Entity\\TodoEntity.cs",
+              "RelativeToolTip": "Entity\\TodoEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T05:47:51.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoDTO.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\DTO\\TodoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TodoDTO.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\DTO\\TodoDTO.cs",
+              "RelativeToolTip": "DTO\\TodoDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T05:47:19.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICosmosDbService.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\CosmosDb\\ICosmosDbService.cs",
+              "RelativeDocumentMoniker": "CosmosDb\\ICosmosDbService.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\CosmosDb\\ICosmosDbService.cs",
+              "RelativeToolTip": "CosmosDb\\ICosmosDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:41:25.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:43:00.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-09T06:50:16.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CodeFile.cs",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Controllers\\CodeFile.cs",
+              "RelativeDocumentMoniker": "Controllers\\CodeFile.cs",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\Controllers\\CodeFile.cs",
+              "RelativeToolTip": "Controllers\\CodeFile.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAwwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T06:29:54.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "todo",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\todo.csproj",
+              "RelativeDocumentMoniker": "todo.csproj",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\todo.csproj",
+              "RelativeToolTip": "todo.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-09T06:13:29.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "todo.http",
+              "DocumentMoniker": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\todo.http",
+              "RelativeDocumentMoniker": "todo.http",
+              "ToolTip": "C:\\Proffesional\\c# Practice\\FirstConsoleAPp\\todo\\todo.http",
+              "RelativeToolTip": "todo.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-04-09T05:20:38.019Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

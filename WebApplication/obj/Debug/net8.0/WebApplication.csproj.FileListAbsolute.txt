@@ -1,0 +1,7 @@
+C:\Proffesional\c# Practice\FirstConsoleAPp\WebApplication\obj\Debug\net8.0\WebApplication.csproj.AssemblyReference.cache
+C:\Proffesional\c# Practice\FirstConsoleAPp\WebApplication\obj\Debug\net8.0\WebApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proffesional\c# Practice\FirstConsoleAPp\WebApplication\obj\Debug\net8.0\WebApplication.AssemblyInfoInputs.cache
+C:\Proffesional\c# Practice\FirstConsoleAPp\WebApplication\obj\Debug\net8.0\WebApplication.AssemblyInfo.cs
+C:\Proffesional\c# Practice\FirstConsoleAPp\WebApplication\obj\Debug\net8.0\WebApplication.csproj.CoreCompileInputs.cache
+C:\Proffesional\c# Practice\FirstConsoleAPp\WebApplication\obj\Debug\net8.0\WebApplication.MvcApplicationPartsAssemblyInfo.cs
+C:\Proffesional\c# Practice\FirstConsoleAPp\WebApplication\obj\Debug\net8.0\WebApplication.MvcApplicationPartsAssemblyInfo.cache

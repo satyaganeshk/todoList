@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "todo.Controllers.TodoController",
+    "Method": "AddTodo",
+    "RelativePath": "api/Todo/AddTodo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "todoDTO",
+        "Type": "todo.DTO.TodoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "todo.Controllers.TodoController",
+    "Method": "DeleteTodo",
+    "RelativePath": "api/Todo/DeleteTodo",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "todo.Controllers.TodoController",
+    "Method": "GetAllTodos",
+    "RelativePath": "api/Todo/GetAllTodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "todo.Controllers.TodoController",
+    "Method": "GetTodoById",
+    "RelativePath": "api/Todo/GetTodoById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "todo.Controllers.TodoController",
+    "Method": "UpdateTodo",
+    "RelativePath": "api/Todo/UpdateTodo",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "title",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "isCompleted",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
